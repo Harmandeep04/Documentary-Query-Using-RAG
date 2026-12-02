@@ -1,2 +1,2 @@
 # Documentary-Query-Using-RAG
-a doucument question-answering system using Retrival-Augmented Generation
+This project will let users upload PDF documents and ask questions using Retrieval-Augmented Generation (RAG).
